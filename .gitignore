@@ -1,0 +1,7 @@
+node_modules/
+dist/
+target/
+squashfs-root/
+*.AppImage
+.omc/
+*.log
